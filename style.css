@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Top page area */
+header {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 45px 20px 25px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 46px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #222222;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #666666;
+}
+
+/* Main content area */
+main {
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 0 24px;
+}
+
+main h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #222222;
+}
+
+/* Booking form */
+form {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333333;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cccccc;
+  border-radius: 0;
+  background-color: #ffffff;
+  color: #222222;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #9acd32;
+  box-shadow: 0 0 0 2px rgba(154, 205, 50, 0.18);
+}
+
+input::placeholder {
+  color: #999999;
+}
+
+select:disabled {
+  background-color: #f5f5f5;
+  color: #999999;
+  cursor: not-allowed;
+}
+
+/* Price text */
+form p {
+  margin-top: 18px;
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+
+form p strong {
+  color: #222222;
+}
+
+#priceDisplay {
+  font-weight: 700;
+  color: #c42020;
+}
+
+/* Buttons */
+button {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#confirmBtn,
+#finalConfirmBtn {
+  width: 100%;
+  padding: 13px 18px;
+  border: 1px solid #222222;
+  background-color: #222222;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#confirmBtn:hover,
+#finalConfirmBtn:hover {
+  background-color: #8cc63f;
+  border-color: #8cc63f;
+  color: #ffffff;
+}
+
+#confirmBtn:disabled {
+  background-color: #dddddd;
+  border-color: #dddddd;
+  color: #888888;
+  cursor: not-allowed;
+}
+
+/* Divider */
+hr {
+  max-width: 560px;
+  margin: 45px auto;
+  border: none;
+  border-top: 1px solid #eeeeee;
+}
+
+/* Confirmation screen */
+#confirmationScreen {
+  max-width: 560px;
+  margin: 0 auto 50px;
+  padding: 28px;
+  border: 1px solid #dddddd;
+  background-color: #ffffff;
+}
+
+#confirmationScreen h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  text-align: left;
+  font-size: 24px;
+  color: #222222;
+}
+
+#confirmationScreen p {
+  margin: 10px 0;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 10px;
+}
+
+#confirmationScreen p:last-of-type {
+  border-bottom: none;
+}
+
+#confirmationScreen strong {
+  display: inline-block;
+  min-width: 140px;
+  color: #333333;
+}
+
+#finalConfirmBtn {
+  margin-top: 24px;
+}
+
+/* Small 931SMD-style accent line */
+main h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 12px auto 0;
+  background-color: #f7d917;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  header {
+    padding: 35px 18px 22px;
+  }
+
+  header h1 {
+    font-size: 36px;
+  }
+
+  header p {
+    font-size: 16px;
+  }
+
+  main {
+    margin: 32px auto;
+    padding: 0 18px;
+  }
+
+  main h2 {
+    font-size: 25px;
+  }
+
+  #confirmationScreen strong {
+    display: block;
+    min-width: 0;
+    margin-bottom: 3px;
+  }
+}
